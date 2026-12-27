@@ -30,5 +30,3 @@ Five participants used the app with adaptation on and off (repeated-measures ANO
 
 Participant data and photos are not included for privacy.
 
-## Team
-- TODO: add team members and their GitHub links
