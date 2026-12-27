@@ -1,0 +1,12 @@
+__pycache__/
+*.task
+*.pt
+faces/*
+!faces/README.txt
+logs/
+gaze/
+gaze_calib.json
+results_summary.csv
+results_anova.xlsx
+content.json.broken
+*.tmp

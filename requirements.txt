@@ -1,0 +1,8 @@
+opencv-python
+mediapipe
+numpy
+ultralytics
+deepface
+tf-keras
+openpyxl
+scipy

@@ -1,0 +1,426 @@
+{
+  "lectures": {
+    "user1": {
+      "title": "Operating Systems - User1",
+      "slides": [
+        {
+          "title": "Welcome",
+          "heading": "Welcome",
+          "bullets": [
+            "Operating Systems",
+            "User1",
+            "Swipe left to start"
+          ],
+          "tip": null
+        },
+        {
+          "title": "What is an OS?",
+          "heading": "What is an OS?",
+          "bullets": [
+            "Manages the hardware for programs",
+            "Gives each program its own memory",
+            "Examples: Windows, Linux, Android"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Processes & Threads",
+          "heading": "Processes & Threads",
+          "bullets": [
+            "A process is a running program",
+            "Threads share the memory of their process",
+            "The scheduler decides who runs next"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Memory Management",
+          "heading": "Memory Management",
+          "bullets": [
+            "Virtual memory hides the real RAM",
+            "Paging splits memory into fixed blocks",
+            "A page fault loads data from disk"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Summary (LAST)",
+          "heading": "Summary (LAST)",
+          "bullets": [
+            "The OS shares CPU and memory fairly"
+          ],
+          "tip": "Swipe up to start the quiz"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "What decides which process runs next?",
+          "options": [
+            "Compiler",
+            "Scheduler",
+            "Router",
+            "Cache"
+          ],
+          "answer": 1,
+          "dist": [
+            10,
+            68,
+            12,
+            10
+          ]
+        },
+        {
+          "q": "Threads of one process share...",
+          "options": [
+            "Memory",
+            "Nothing",
+            "The screen only",
+            "The keyboard only"
+          ],
+          "answer": 0,
+          "dist": [
+            58,
+            12,
+            18,
+            12
+          ]
+        },
+        {
+          "q": "Paging splits memory into...",
+          "options": [
+            "Files",
+            "Packets",
+            "Fixed-size blocks",
+            "Threads"
+          ],
+          "answer": 2,
+          "dist": [
+            15,
+            20,
+            55,
+            10
+          ]
+        }
+      ]
+    },
+    "user2": {
+      "title": "Artificial Intelligence - User2",
+      "slides": [
+        {
+          "title": "Welcome",
+          "heading": "Welcome",
+          "bullets": [
+            "Artificial Intelligence",
+            "User2",
+            "Swipe left to start"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Natural Language",
+          "heading": "Natural Language",
+          "bullets": [
+            "Understands and produces text",
+            "Used in translation and chatbots"
+          ],
+          "tip": null
+        },
+        {
+          "title": "TCP vs UDP",
+          "heading": "TCP vs UDP",
+          "bullets": [
+            "TCP: reliable and ordered",
+            "UDP: fast, no delivery guarantee"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Machine Learning",
+          "heading": "Machine Learning",
+          "bullets": [
+            "Learns patterns from data",
+            "Supervised: labeled examples",
+            "Unsupervised: finds groups by itself"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Computer Vision",
+          "heading": "Computer Vision",
+          "bullets": [
+            "Understands images and video",
+            "Hand tracking finds 21 landmarks",
+            "Used in gesture control"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Summary (LAST)",
+          "heading": "Summary (LAST)",
+          "bullets": [
+            "AI learns from data"
+          ],
+          "tip": "Swipe up to start the quiz"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "How many landmarks does MediaPipe find on a hand?",
+          "options": [
+            "5",
+            "10",
+            "21",
+            "50"
+          ],
+          "answer": 2,
+          "dist": [
+            8,
+            14,
+            68,
+            10
+          ]
+        },
+        {
+          "q": "How many landmarks does MediaPipe find on a hand? (copy)",
+          "options": [
+            "5",
+            "10",
+            "21",
+            "50"
+          ],
+          "answer": 2,
+          "dist": [
+            8,
+            14,
+            68,
+            10
+          ]
+        },
+        {
+          "q": "Computer vision works mainly with...",
+          "options": [
+            "Images and video",
+            "Sound only",
+            "Text only",
+            "Cables"
+          ],
+          "answer": 0,
+          "dist": [
+            74,
+            10,
+            8,
+            8
+          ]
+        }
+      ]
+    },
+    "default": {
+      "title": "Computer Networks",
+      "slides": [
+        {
+          "title": "Welcome",
+          "heading": "Welcome",
+          "bullets": [
+            "Computer Networks",
+            "Swipe left to start"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Data Link Layer",
+          "heading": "Data Link Layer",
+          "bullets": [
+            "Frames and MAC addresses",
+            "Switches forward frames inside one network"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Network Layer: IP",
+          "heading": "Network Layer: IP",
+          "bullets": [
+            "Every device has an IP address",
+            "Packets travel hop by hop"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Transport Layer: TCP",
+          "heading": "Transport Layer: TCP",
+          "bullets": [
+            "Reliable and ordered",
+            "Slower: handshake and acknowledgements"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Ports",
+          "heading": "Ports",
+          "bullets": [
+            "A port identifies the application",
+            "Example: HTTP 80, HTTPS 443"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Summary (LAST)",
+          "heading": "Network layers",
+          "bullets": [
+            "Physical & Data Link layers",
+            "Network Layers routes packets",
+            "Transport Layer deliver data"
+          ],
+          "tip": "Swipe up to start the quiz"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which layer routes packets?",
+          "options": [
+            "Physical",
+            "Network",
+            "Data link",
+            "Transport"
+          ],
+          "answer": 1,
+          "dist": [
+            10,
+            70,
+            12,
+            8
+          ]
+        },
+        {
+          "q": "Which protocol is reliable and ordered?",
+          "options": [
+            "UDP",
+            "ICMP",
+            "TCP",
+            "ARP"
+          ],
+          "answer": 2,
+          "dist": [
+            20,
+            15,
+            55,
+            10
+          ]
+        },
+        {
+          "q": "What identifies an application on a computer?",
+          "options": [
+            "MAC address",
+            "Port number",
+            "IP address",
+            "Cable"
+          ],
+          "answer": 1,
+          "dist": [
+            8,
+            80,
+            7,
+            5
+          ]
+        },
+        {
+          "q": "Switches forward frames using...",
+          "options": [
+            "IP addresses",
+            "Port numbers",
+            "MAC addresses",
+            "URLs"
+          ],
+          "answer": 2,
+          "dist": [
+            30,
+            20,
+            40,
+            10
+          ]
+        },
+        {
+          "q": "HTTP works at which layer?",
+          "options": [
+            "Application",
+            "Network",
+            "Physical",
+            "Transport"
+          ],
+          "answer": 0,
+          "dist": [
+            62,
+            15,
+            13,
+            10
+          ]
+        }
+      ]
+    },
+    "user5": {
+      "title": "Operating Systems - User5",
+      "slides": [
+        {
+          "title": "Welcome",
+          "heading": "Welcome",
+          "bullets": [
+            "Operating Systems",
+            "Swipe left to start"
+          ],
+          "tip": null
+        },
+        {
+          "title": "Network Layers",
+          "heading": "Network Layers",
+          "bullets": [
+            "Physical, Data Link, Network, Transport",
+            "Each layer serves the one above it"
+          ],
+          "tip": null
+        },
+        {
+          "title": "CPU Scheduling",
+          "heading": "CPU Scheduling",
+          "bullets": [
+            "First come, first served",
+            "Round robin gives each process a time slice"
+          ],
+          "tip": null
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Which scheduling uses time slices?",
+          "options": [
+            "FIFO",
+            "Round robin",
+            "Shortest job",
+            "Priority"
+          ],
+          "answer": 1,
+          "dist": [
+            14,
+            60,
+            13,
+            13
+          ]
+        },
+        {
+          "q": "A deadlock means processes...",
+          "options": [
+            "Run faster",
+            "Wait forever",
+            "Share the screen",
+            "Exit"
+          ],
+          "answer": 1,
+          "dist": [
+            14,
+            60,
+            13,
+            13
+          ]
+        }
+      ]
+    }
+  }
+}
